@@ -1,1 +1,1 @@
-Welcome to the c-r-entrepreneurism wiki!
+“Unlock Life Beyond The Screen: Your Time, Your Way”.
