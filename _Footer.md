@@ -1,2 +1,0 @@
-1. https://www.apple.com
-2. https://www.ray-ban.com/usa?cid=PM-SGA_300419-1.US-RayBan-EN-B-Core-Exact-Desktop_TM-All_ray+ban&s_kwcid=AL!16196!3!659471931517!e!!g!!ray%20ban!18875283262!142915168706&gad_source=1&gclid=Cj0KCQiAgqGrBhDtARIsAM5s0_mh8_KbX6_dOFlsJvXd8Ox_DVSO4ce3ZuzoYQIk_AI9gCv8zzKYe28aAkXDEALw_wcB&gclsrc=aw.ds
