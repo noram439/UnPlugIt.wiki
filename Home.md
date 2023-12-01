@@ -1,4 +1,4 @@
-“Unlock Life Beyond The Screen: Your Time, Your Way”.
+_**“Unlock Life Beyond The Screen”**_.
 
 Within the past few decades, technology has grown at an unprecedented rate. Technology provides solutions to many different problems. Despite all that technology might help us in life, it’s a double edged sword. Technology addiction has become a major problem within these past few years and my company aims to provide a solution to this. The driving goal of this company is to provide a way for people to reduce their screen time and instead dedicate that time into something more productive and fulfilling.
 
