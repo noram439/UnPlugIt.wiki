@@ -15,3 +15,7 @@ The second of our experiments to target this specific OKR would be the release o
 _**OKR #3 Experiments:**_
 
 The final experiments we’d have to test the OKR (focusing on our last one) would be the collaboration with a mental health organization or workplace to provide access to our tools. We’d monitor and measure changes in screen time habits, stress levels, and productivity among the participants. This would allow us to evaluate the impact of our partnerships on user engagement, well-being improvement, and the potential for scaling up such collaborations to reach a wider audience, and therefore provide more help.
+
+_**Priorities:**_
+
+The first of these experiments we would test first would be the release of numerous features on our screen time reduction services. The reason for this would be to better understand what exactly people need the most help on. We’d be able to better serve those needs and grow our products, partnerships, and reach. In reality the results of this experiment would determine exactly how effective our business model is and what changes we’d need to make to reach our goals. The one that would probably be saved to last would be the ones involving our partnerships with bigger health organizations as, though important, we must first gain a solid user base and data/research group.
