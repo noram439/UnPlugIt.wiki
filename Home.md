@@ -9,3 +9,7 @@ As a company, our purpose is to help those who are hooked by technology and guid
 **Summary:** 
 1. Help is available, change is possible
 2. Time is limited, make the best of it
+
+
+LINK TO THE VIDEO (COULDN'T PUBLISH TO YOUTUBE):
+https://www.loom.com/share/ca5fdcad153e491e9643c76f8705c519?sid=88ae0252-eb36-4c20-8667-cefb4df2d69a
